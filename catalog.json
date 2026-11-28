@@ -1,0 +1,6 @@
+{
+  "books": [
+    { "id": "fangu", "title": "凡骨", "file": "novel.json" },
+    { "id": "shoutian", "title": "瘦田養脈", "file": "shoutian.json", "finished": true }
+  ]
+}
