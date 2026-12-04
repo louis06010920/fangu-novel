@@ -1,10 +1,44 @@
 {
   "books": [
-    { "id": "fangu", "title": "凡骨", "file": "novel.json" },
-    { "id": "shoutian", "title": "瘦田養脈", "file": "shoutian.json", "finished": true },
-    { "id": "shanzhong-lunzhibu", "title": "山中輪值簿", "file": "shanzhong-lunzhibu.json", "finished": true },
-    { "id": "jinhuo", "title": "燼火", "file": "jinhuo.json" },
-    { "id": "chaoguo-yaguan", "title": "潮過牙關", "file": "chaoguo-yaguan.json", "finished": false },
-    { "id": "yanmen-buliudao", "title": "雁門不留刀", "file": "yanmen-buliudao.json", "finished": true }
+    {
+      "id": "fangu",
+      "title": "凡骨",
+      "file": "novel.json"
+    },
+    {
+      "id": "shoutian",
+      "title": "瘦田養脈",
+      "file": "shoutian.json",
+      "finished": true
+    },
+    {
+      "id": "shanzhong-lunzhibu",
+      "title": "山中輪值簿",
+      "file": "shanzhong-lunzhibu.json",
+      "finished": true
+    },
+    {
+      "id": "jinhuo",
+      "title": "燼火",
+      "file": "jinhuo.json"
+    },
+    {
+      "id": "chaoguo-yaguan",
+      "title": "潮過牙關",
+      "file": "chaoguo-yaguan.json",
+      "finished": false
+    },
+    {
+      "id": "yanmen-buliudao",
+      "title": "雁門不留刀",
+      "file": "yanmen-buliudao.json",
+      "finished": true
+    },
+    {
+      "id": "jianwei",
+      "title": "見微",
+      "file": "jianwei.json",
+      "finished": false
+    }
   ]
 }
