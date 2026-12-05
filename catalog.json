@@ -39,6 +39,12 @@
       "title": "見微",
       "file": "jianwei.json",
       "finished": true
+    },
+    {
+      "id": "wanxiang",
+      "title": "萬象",
+      "file": "wanxiang.json",
+      "finished": false
     }
   ]
 }
