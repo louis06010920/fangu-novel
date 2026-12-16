@@ -51,6 +51,12 @@
       "title": "蓬萊算仙",
       "file": "penglai-suanxian.json",
       "finished": false
+    },
+    {
+      "id": "tudigong",
+      "title": "土地公今天也在加班",
+      "file": "tudigong.json",
+      "finished": false
     }
   ]
 }
